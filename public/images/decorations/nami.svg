@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="c">
+      <circle cx="50" cy="50" r="46"/>
+    </clipPath>
+    <pattern id="a" width="48" height="36" patternUnits="userSpaceOnUse">
+      <g id="w" fill="#c8361e" stroke="#f8ebce" stroke-width="3">
+        <circle cx="24" cy="24" r="22"/>
+        <circle cx="24" cy="24" r="15"/>
+        <circle cx="24" cy="24" r="8"/>
+      </g>
+      <use href="#w" x="-24" y="-18"/>
+      <use href="#w" x="24" y="-18"/>
+      <use href="#w" x="-24" y="18"/>
+      <use href="#w" x="24" y="18"/>
+    </pattern>
+  </defs>
+  <circle cx="50" cy="50" r="50" fill="#c8361e"/>
+  <rect width="100" height="100" fill="url(#a)" clip-path="url(#c)"/>
+</svg>
